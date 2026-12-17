@@ -431,3 +431,18 @@ footer p {
     letter-spacing: 6px;
   }
 }
+/* Perbaikan layout kontak */
+.contact-grid {
+  align-items: start;
+}
+
+.map-container {
+  height: 320px !important;   /* sesuaikan tinggi maps */
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
